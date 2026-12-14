@@ -56,7 +56,7 @@ export default function Footer({ dict, navDict, settings, lang, documents = [] }
     { href: `${lp}/galeri`, label: navDict.gallery },
     { href: `${lp}/kusadasi`, label: navDict.kusadasi },
     { href: `${lp}/iletisim`, label: navDict.contact },
-    { href: 'https://kurumsal.karaaslanhotels.com', label: 'Kurumsal' },
+    { href: 'https://kurumsal.karaaslanhotels.com', label: lang === 'en' ? 'Corporate' : lang === 'de' ? 'Firmenkunden' : 'Kurumsal' },
     { href: `${lp}/blog`, label: 'Blog' },
   ];
 

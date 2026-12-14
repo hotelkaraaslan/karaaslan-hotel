@@ -10,8 +10,11 @@ export async function middleware(request: NextRequest) {
   const hostname = request.headers.get("host") || "";
   const subdomain = hostname.split(".")[0];
 
-  // kurumsal.karaaslanhotels.com → /kurumsal-site
+  // kurumsal.karaaslanhotels.com → /kurumsal-site (API routes pass through)
   if (subdomain === "kurumsal") {
+    if (pathname.startsWith("/api")) {
+      return NextResponse.next();
+    }
     const url = request.nextUrl.clone();
     url.pathname = `/kurumsal-site${pathname === "/" ? "" : pathname}`;
     return NextResponse.rewrite(url);
