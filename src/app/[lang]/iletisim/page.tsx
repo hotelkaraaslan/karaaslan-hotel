@@ -117,7 +117,7 @@ export default async function IletisimPage({ params }: { params: Promise<{ lang:
             <h3 className="font-[family-name:var(--font-heading)] text-2xl text-primary mb-8 text-center">{ct.mapTitle}</h3>
             <div className="w-full h-[400px] bg-white">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3147.8!2d27.2605!3d37.8575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b92b0a1a7e9c35%3A0x!2sKu%C5%9Fadas%C4%B1!5e0!3m2!1str!2str!4v1"
+                src="https://www.google.com/maps?q=37.8664217,27.2638961&z=18&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
